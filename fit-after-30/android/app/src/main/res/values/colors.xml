@@ -1,0 +1,4 @@
+<resources>
+ <!-- Hintergrund des App-Icons im Startbildschirm (Android 12+); passt zu ic_launcher_background -->
+ <color name="splash_icon_background">#C4EE3A</color>
+</resources>

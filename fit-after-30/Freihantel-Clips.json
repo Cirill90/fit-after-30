@@ -1,0 +1,25 @@
+{
+  "version": "0.92",
+  "provider": "Higgsfield",
+  "video_model": "kling3_0_turbo",
+  "duration_seconds": 5,
+  "resolution": "720p",
+  "selected_jobs": {
+    "dbsquat": "a526bac3-1e1a-4969-b205-289179b5a52f",
+    "dbrdl": "1abad3d7-ec32-4cff-a422-e2d47f37d608",
+    "dblunge": "e9cfac78-04fa-487b-a010-3cdd8976599b",
+    "dbbridge": "d6d2d724-6aea-4344-81b3-623a0ce0091b",
+    "dbrow": "93749706-bc98-4040-a511-e496d2502181",
+    "dbpress": "c334870d-ea2c-4816-aaa8-9ec22968ca76",
+    "dbcurl": "481e4fee-040e-43c8-a66b-d0e92ce91c74",
+    "dbmarch": "bf84a2d1-0664-44cd-ad0e-b992b6fab8b2"
+  },
+  "rejected_jobs": {
+    "dbrdl": [{"job_id": "b5361693-aa56-4690-bb8e-dc46f920cda7", "reason": "Zu squatartige Bewegung."}],
+    "dbpress": [
+      {"job_id": "c82dce93-7460-49bd-bbe2-59a9226f6cff", "reason": "Hanteln oben abgeschnitten."},
+      {"job_id": "568f09bf-0828-4efe-83bd-a6a953d04c43", "reason": "Kaum sichtbarer Bewegungsumfang."}
+    ]
+  },
+  "qa_method": "Fünf Einzelbilder pro Clip gesichtet; Bewegungsablauf, Equipment und Bildausschnitt beurteilt. Keine fachliche Trainerprüfung."
+}

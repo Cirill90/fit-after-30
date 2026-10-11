@@ -1,0 +1,97 @@
+{
+  "selected_reference": "e32cb986-f394-4e49-a132-82d997235d96",
+  "clips": {
+    "stand": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083538_d9665efa-017c-4b62-b061-17ba995f3be0.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 1,
+      "job_index": 1
+    },
+    "arms": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083538_128e9cb9-fe6b-4884-bb89-23e705f41789.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 2,
+      "job_index": 2
+    },
+    "march": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083538_8594db92-0c07-4e14-ad9a-d8254313eafc.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 2,
+      "job_index": 3
+    },
+    "jump": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_084037_87c3c506-d4dc-43ca-a54a-384059694de5.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 1.2,
+      "job_index": 13
+    },
+    "squat": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083308_5655f170-c6c7-4fd4-9d96-32265bb15d24.mp4",
+      "start": 1,
+      "end": 3.2,
+      "poster": 1,
+      "job_index": 0
+    },
+    "pushup": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_121611_b95fea68-b5be-47f6-8c29-c7455379e2e4.mp4",
+      "start": 0,
+      "end": 4.0,
+      "poster": 0.4,
+      "pingpong": false,
+      "job_id": "b95fea68-b5be-47f6-8c29-c7455379e2e4"
+    },
+    "plank": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_084416_f9022139-cb0a-4f67-a79d-b3e6a2be8c69.mp4",
+      "start": 3,
+      "end": 4.9,
+      "poster": 0.8,
+      "job_index": 15
+    },
+    "bridge": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083654_00f7ed7f-da60-4144-a25e-575c33b1e652.mp4",
+      "start": 2,
+      "end": 4.9,
+      "poster": 1.8,
+      "job_index": 7
+    },
+    "climber": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_084637_defa7530-b998-4e0d-a52f-37c09781f577.mp4",
+      "start": 2,
+      "end": 4.9,
+      "poster": 1.5,
+      "job_index": 17
+    },
+    "stretch": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_085138_8913b28a-2583-41fa-bfa9-9792dfc9e847.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 1,
+      "job_index": 19
+    },
+    "coffee": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083655_e0a0bce6-0146-433d-aa8b-664067f1bd25.mp4",
+      "start": 3.4,
+      "end": 4.9,
+      "poster": 0.7,
+      "job_index": 10
+    },
+    "raise": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_083654_5b0a5ca0-f0f8-4b5c-a255-65ee577ecb63.mp4",
+      "start": 0,
+      "end": 4.9,
+      "poster": 1,
+      "job_index": 11
+    },
+    "legraise": {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JeLjmUdlmHFviAXphnPUlbaLWs/hf_20260927_084558_d3ccb9cf-f8cc-4b8e-a98d-b0a4f699ff44.mp4",
+      "start": 2,
+      "end": 4.9,
+      "poster": 1,
+      "job_index": 16
+    }
+  }
+}

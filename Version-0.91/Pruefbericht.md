@@ -1,0 +1,24 @@
+# Prüfbericht 0.91
+
+- 37 automatisierte Prüfungen bestanden (Node, simulierte DOM-Umgebung).
+- Korrekturen an den Prüfungen aus 0.9:
+  - Die Testumgebung lud noch die 0.8-Figurendateien und kannte nur den zuletzt registrierten Timer. Deshalb scheiterten dort alle 35 Prüfungen.
+  - Die Testumgebung liest die Skripte jetzt direkt aus `index.html`. Die veralteten Figurentests sind durch Video-Prüfungen ersetzt.
+- Neue Prüfungen für Plus:
+  - Genau 18 kostenlose Übungen; 12 kostenlose und 8 gesperrte Pläne.
+  - Gesperrte Pläne öffnen die Plus-Seite mit allen drei Preisen; nach der Freischaltung ist alles offen.
+  - Der alte Demo-Schalter schaltet nichts frei; der Play-Status bleibt nach einem Neustart erhalten.
+  - Käufe laufen über die Android-Brücke; ein Widerruf sperrt wieder.
+  - Beim Start wird Google Play auch vor dem Laden der Produkte abgefragt.
+  - Testkäufe gibt es nur im Testmodus.
+  - Gesperrte Übungen lassen sich nicht in eigene Trainings übernehmen.
+  - Das Blatt einer gesperrten Übung lädt kein Video.
+- Browserprüfung (375 × 812):
+  - Plus-Seite, gesperrte Pläne mit „✦ PLUS“, gesperrte Übung, Baukasten.
+  - Testkauf Lifetime: alle Pläne frei; nach Beenden des Testmodus wieder 8 gesperrt.
+  - Keine Konsolenfehler.
+- Android: Gradle-Build (AGP 9.4.1, Billing 9.1.0) erfolgreich. APK und AAB signiert, gleicher Schlüssel wie 0.9. VersionCode 68, VersionName 0.91.
+- Nicht geprüft:
+  - Echter Kauf über Google Play; dafür fehlen Play-Console-Einrichtung und Upload.
+  - Durchlauf auf einem echten Gerät.
+  - Serverseitige Kaufprüfung (nicht vorhanden).

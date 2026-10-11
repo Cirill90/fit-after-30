@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vorschau",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--directory",
+        "fit-after-30/web"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "studio",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "3D-Studio/server.py",
+        "8770"
+      ],
+      "port": 8770
+    }
+  ]
+}

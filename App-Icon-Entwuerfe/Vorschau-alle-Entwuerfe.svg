@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1120" font-family="Inter, sans-serif">
+<defs><clipPath id="circ" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".3333"/></clipPath><clipPath id="sq" clipPathUnits="objectBoundingBox"><path transform="translate(.16667 .16667) scale(0.0061728)" d="M54,0 C92,0 108,16 108,54 C108,92 92,108 54,108 C16,108 0,92 0,54 C0,16 16,0 54,0 Z"/></clipPath></defs>
+<rect width="750.0" height="1120" fill="#EEF1F8"/><rect x="750.0" width="750.0" height="1120" fill="#0B0F1E"/>
+<text x="40" y="58" font-size="30" font-weight="800" fill="#16213D">Heller Modus</text>
+<text x="790.0" y="58" font-size="30" font-weight="800" fill="#FFFFFF">Dunkler Modus</text>
+<text x="40.0" y="130" font-size="22" font-weight="800" fill="#16213D">1 · Aufwärts</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-hell.svg" x="-2.5" y="112.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-hell.svg" x="197.5" y="112.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f440.0185"><feFlood flood-color="#1F3A93"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="495.0" cy="240.0" r="55.0" fill="#DCE3FF"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/android/monochrom.png" x="412.5" y="157.5" width="165.0" height="165.0" filter="url(#f440.0185)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-hell.svg" x="572.0" y="187.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-hell.svg" x="668.0" y="205.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="125.0" y="360" font-size="15" text-anchor="middle" fill="#7D8598">rund</text>
+<text x="325.0" y="360" font-size="15" text-anchor="middle" fill="#7D8598">Squircle</text>
+<text x="495.0" y="360" font-size="15" text-anchor="middle" fill="#7D8598">Themed Icon</text>
+<text x="660.0" y="360" font-size="15" text-anchor="middle" fill="#7D8598">72 / 48 px</text>
+<text x="790.0" y="130" font-size="22" font-weight="800" fill="#FFFFFF">1 · Aufwärts</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-dunkel.svg" x="747.5" y="112.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-dunkel.svg" x="947.5" y="112.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f1190.0185"><feFlood flood-color="#C9D3FF"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="1245.0" cy="240.0" r="55.0" fill="#2E3550"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/android/monochrom.png" x="1162.5" y="157.5" width="165.0" height="165.0" filter="url(#f1190.0185)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-dunkel.svg" x="1322.0" y="187.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/1-Aufwaerts/icon-dunkel.svg" x="1418.0" y="205.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="875.0" y="360" font-size="15" text-anchor="middle" fill="#8A93AD">rund</text>
+<text x="1075.0" y="360" font-size="15" text-anchor="middle" fill="#8A93AD">Squircle</text>
+<text x="1245.0" y="360" font-size="15" text-anchor="middle" fill="#8A93AD">Themed Icon</text>
+<text x="1410.0" y="360" font-size="15" text-anchor="middle" fill="#8A93AD">72 / 48 px</text>
+<text x="40.0" y="460" font-size="22" font-weight="800" fill="#16213D">2 · Kurzhantel</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-hell.svg" x="-2.5" y="442.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-hell.svg" x="197.5" y="442.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f440.0515"><feFlood flood-color="#1F3A93"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="495.0" cy="570.0" r="55.0" fill="#DCE3FF"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/android/monochrom.png" x="412.5" y="487.5" width="165.0" height="165.0" filter="url(#f440.0515)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-hell.svg" x="572.0" y="517.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-hell.svg" x="668.0" y="535.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="125.0" y="690" font-size="15" text-anchor="middle" fill="#7D8598">rund</text>
+<text x="325.0" y="690" font-size="15" text-anchor="middle" fill="#7D8598">Squircle</text>
+<text x="495.0" y="690" font-size="15" text-anchor="middle" fill="#7D8598">Themed Icon</text>
+<text x="660.0" y="690" font-size="15" text-anchor="middle" fill="#7D8598">72 / 48 px</text>
+<text x="790.0" y="460" font-size="22" font-weight="800" fill="#FFFFFF">2 · Kurzhantel</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-dunkel.svg" x="747.5" y="442.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-dunkel.svg" x="947.5" y="442.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f1190.0515"><feFlood flood-color="#C9D3FF"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="1245.0" cy="570.0" r="55.0" fill="#2E3550"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/android/monochrom.png" x="1162.5" y="487.5" width="165.0" height="165.0" filter="url(#f1190.0515)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-dunkel.svg" x="1322.0" y="517.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/2-Kurzhantel/icon-dunkel.svg" x="1418.0" y="535.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="875.0" y="690" font-size="15" text-anchor="middle" fill="#8A93AD">rund</text>
+<text x="1075.0" y="690" font-size="15" text-anchor="middle" fill="#8A93AD">Squircle</text>
+<text x="1245.0" y="690" font-size="15" text-anchor="middle" fill="#8A93AD">Themed Icon</text>
+<text x="1410.0" y="690" font-size="15" text-anchor="middle" fill="#8A93AD">72 / 48 px</text>
+<text x="40.0" y="790" font-size="22" font-weight="800" fill="#16213D">3 · Neuer Tag</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-hell.svg" x="-2.5" y="772.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-hell.svg" x="197.5" y="772.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f440.0845"><feFlood flood-color="#1F3A93"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="495.0" cy="900.0" r="55.0" fill="#DCE3FF"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/android/monochrom.png" x="412.5" y="817.5" width="165.0" height="165.0" filter="url(#f440.0845)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-hell.svg" x="572.0" y="847.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-hell.svg" x="668.0" y="865.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="125.0" y="1020" font-size="15" text-anchor="middle" fill="#7D8598">rund</text>
+<text x="325.0" y="1020" font-size="15" text-anchor="middle" fill="#7D8598">Squircle</text>
+<text x="495.0" y="1020" font-size="15" text-anchor="middle" fill="#7D8598">Themed Icon</text>
+<text x="660.0" y="1020" font-size="15" text-anchor="middle" fill="#7D8598">72 / 48 px</text>
+<text x="790.0" y="790" font-size="22" font-weight="800" fill="#FFFFFF">3 · Neuer Tag</text>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-dunkel.svg" x="747.5" y="772.5" width="255.0" height="255.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-dunkel.svg" x="947.5" y="772.5" width="255.0" height="255.0" clip-path="url(#sq)"/>
+<filter id="f1190.0845"><feFlood flood-color="#C9D3FF"/><feComposite in2="SourceAlpha" operator="in"/></filter><circle cx="1245.0" cy="900.0" r="55.0" fill="#2E3550"/><image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/android/monochrom.png" x="1162.5" y="817.5" width="165.0" height="165.0" filter="url(#f1190.0845)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-dunkel.svg" x="1322.0" y="847.0" width="108.0" height="108.0" clip-path="url(#circ)"/>
+<image xlink:href="/home/cirill/Dokumente/Fitness App 30+/App-Icon-Entwuerfe/3-Neuer-Tag/icon-dunkel.svg" x="1418.0" y="865.0" width="72.0" height="72.0" clip-path="url(#circ)"/>
+<text x="875.0" y="1020" font-size="15" text-anchor="middle" fill="#8A93AD">rund</text>
+<text x="1075.0" y="1020" font-size="15" text-anchor="middle" fill="#8A93AD">Squircle</text>
+<text x="1245.0" y="1020" font-size="15" text-anchor="middle" fill="#8A93AD">Themed Icon</text>
+<text x="1410.0" y="1020" font-size="15" text-anchor="middle" fill="#8A93AD">72 / 48 px</text>
+</svg>

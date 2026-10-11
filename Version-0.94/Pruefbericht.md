@@ -1,0 +1,23 @@
+# Prüfbericht Version 0.94
+
+- 45 automatisierte Regressionen bestanden (`node tests/regression.cjs`). Neu geprüft:
+  - Abo nur mit Konto, Lifetime ohne Konto
+  - Das Abo eines anderen Kontos schaltet nichts frei.
+  - Überführung alter Test- und Play-Stände
+  - Lifetime wird nach der Anmeldung einmalig serverseitig verknüpft.
+  - Der Plus-Status vom Server schaltet auf einem neuen Gerät frei.
+  - Ein Kauf eines fremden Kontos (409) sperrt wieder.
+  - „Konto löschen“ erscheint nur angemeldet.
+- Fehler gefunden und behoben: Lief beim Anmelden noch ein Abgleich vom App-Start, wurde der neue Abgleich verworfen. Jetzt folgt ein zweiter Durchlauf.
+- Browser-Vorschau (375 px):
+  - Abo ohne Konto zeigt „Anmelden und Abo starten“ und das Anmeldefenster mit Google und E-Mail.
+  - Lifetime ohne Konto zeigt „Kauf mit Konto sichern?“.
+  - Keine Konsolenfehler.
+- Supabase: Die Auth-Einstellungen melden E-Mail aktiv und Google noch **nicht** aktiv. Das muss der Inhaber im Dashboard einrichten (siehe Anleitung).
+- Edge Functions und Row Level Security sind geprüft (siehe `supabase/LIESMICH.md`).
+- APK und AAB mit Gradle gebaut, Signatur geprüft. Gleicher Schlüssel wie bisher, `versionCode` 71, `versionName` 0.94.
+- Nicht getestet:
+  - echtes Gerät
+  - Google-Anmeldung (noch nicht eingerichtet)
+  - Rücksprung in die App aus Chrome
+  - echte Play-Käufe und ihre serverseitige Prüfung (brauchen Test-Track, Produkte und das Dienstkonto)

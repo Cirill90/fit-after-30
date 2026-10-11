@@ -1,0 +1,190 @@
+{
+  "calfraise": {
+    "status": "selected",
+    "start_image_job": "6150af7a-3d4b-4069-9aea-812d9665a18a",
+    "video_job": "47fdd1a5-7cf3-4f44-b409-7116fbed8cc7",
+    "selected_seconds": [
+      0,
+      3.2
+    ],
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "forearmplank": {
+    "status": "selected",
+    "start_image_job": "eaa7c6f6-0017-499a-86a0-7f4202c94fc9",
+    "video_job": "6b21ed28-dfa0-4adb-8e2e-fabb1b1c5e0c",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "frontraise": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "29a01859-3b9f-44fb-a9a1-0e8f3996e6b2",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "bicepcurl": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "7512d24a-f637-4b67-8bfe-65075bf07b1a",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "shoulderroll_rejected": {
+    "status": "rejected_motion_too_subtle",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "75dc0a04-bb26-4195-9512-ef030d2cfc8d"
+  },
+  "overheadreach_rejected": {
+    "status": "rejected_hands_cropped",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "94c78479-d37b-4fd3-8e4c-576287e3aa7f"
+  },
+  "fullpushup_rejected": {
+    "status": "rejected_head_cropped",
+    "start_image_job": "dbe43736-9005-40d4-9caa-d424164bbf86",
+    "video_job": "da87870e-f542-4b22-8f43-7325516e5e56"
+  },
+  "calfraise_rejected": {
+    "status": "rejected_motion_unclear",
+    "start_image_job": "53a76278-950f-440b-9746-292747c2d4f5",
+    "video_job": "6f4b7798-6965-4b08-b5a9-157b1296bfaf"
+  },
+  "deadbug": {
+    "status": "selected",
+    "start_image_job": "c817fe79-9ce1-47c8-a2a0-1ec56d877298",
+    "video_job": "3e25a39e-29bb-4a8f-8505-7fa1511d16b0",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "birddog": {
+    "status": "selected",
+    "start_image_job": "1f004725-0ee8-4b73-9cca-f8275636904b",
+    "video_job": "4eba04df-a418-4753-ae47-1ca37f3812b0",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "sidestep": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "36aca04c-b476-4ef7-b88d-c3b4d29e9537",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "shoulderroll_rejected_2": {
+    "status": "rejected_wrong_motion",
+    "video_job": "6efb0ca8-970c-450f-a40c-4cee67fdeba4"
+  },
+  "hiphinge_rejected": {
+    "status": "rejected_squat_instead_of_hip_hinge",
+    "video_job": "c457d1ba-da6d-4d08-a9b8-1102b6508e96"
+  },
+  "kneelift": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "6ddf9eb6-333c-45c3-90c5-3396ff8a1b3d",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "heelkick": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "6ce6bc7a-1f90-46b6-95d1-30e44d5c5e46",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "overheadreach": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "f5b51c7e-5851-4760-950c-541ad57d1c74",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "reverselunge": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "af1fec17-d57d-47c7-aa8a-cdcf90a9bab2",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "sidelunge": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "71886c9d-c2ca-4599-9159-481822b1d6b2",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "abduction": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "266e487e-50a5-454a-95a4-babe1499c940",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "chestopen": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "ea7e7f67-8744-48cd-a2a6-fabc70f8c503",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "sidebend": {
+    "status": "selected",
+    "start_image_job": "e32cb986-f394-4e49-a132-82d997235d96",
+    "video_job": "423260f6-4f9d-4632-9985-ff186276e44b",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "kickback_rejected": {
+    "status": "rejected_forward_leg_motion",
+    "video_job": "e9ced826-771c-4814-aa6f-96e5ff55d23e"
+  },
+  "hiphinge": {
+    "status": "selected",
+    "start_image_job": "8f99a4ba-4255-4670-9668-d63538463b71",
+    "video_job": "137c9140-42ad-4773-b2df-bfb48c184725",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "kickback": {
+    "status": "selected",
+    "start_image_job": "175a4231-81d1-4862-8856-649497980899",
+    "video_job": "b2bdbe23-51de-4043-b210-ba50b2647bf5",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "hamstretch": {
+    "status": "selected",
+    "start_image_job": "16b2a7d8-c71e-4e7f-913f-22dce7c5638f",
+    "video_job": "5a70a725-3919-483d-b1fb-ea4c85f26082",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "pushup": {
+    "status": "selected",
+    "start_image_job": "4c7ee6f7-08e5-41f5-82d8-32ef1e54b03e",
+    "video_job": "a6d3dd90-cf5f-412a-b6cb-eb7fc57fa306",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "shoulderroll": {
+    "status": "selected",
+    "start_image_job": "bc2fdea7-7c69-4f8c-ba37-bc0defc75647",
+    "video_job": "07d4e20c-acfe-4907-82c7-d97c86181311",
+    "model": "kling3_0_turbo",
+    "resolution": "720p"
+  },
+  "hamstretch_rejected": {
+    "status": "rejected_lunge_instead_of_stretch",
+    "video_job": "1025e478-3932-44c6-af17-d0fa9f32ba81"
+  },
+  "fullpushup_rejected_2": {
+    "status": "rejected_head_clipped",
+    "video_job": "492b1319-96f7-4ef5-8e6a-a9fab541f0d9"
+  },
+  "shoulderroll_rejected_3": {
+    "status": "rejected_elbows_bent",
+    "video_job": "1ca3b6a5-3122-4c70-b28e-6f045f3b2b41"
+  }
+}

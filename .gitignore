@@ -1,0 +1,21 @@
+﻿# Signaturschluessel und lokale Konfiguration (nie ins Repository)
+*.keystore
+*.jks
+local.properties
+.env
+
+# Build-Ergebnisse und Binaerdateien
+*.apk
+*.aab
+*.idsig
+*.zip
+Fit-After-30-Vorschau.html
+build/
+.gradle/
+.build/
+
+# Sicherungen und generierte Ausgaben
+Sicherung-*/
+alt-v0.1/
+Vorschau-v0.5/
+outputs/
